@@ -1,0 +1,9 @@
+/* Default (light) theme */
+:root, html[data-theme="light"] {
+  --bulma-logo-color: #000000; /* Black for light background */ 
+}
+
+/* Dark theme */
+html[data-theme="dark"] {
+  --bulma-logo-color: #ffffff; /* White for dark background */
+}
